@@ -37,7 +37,13 @@
 # * To keep this tutorial compact, helper functions are located in `helpers.py` in this directory.
 
 # %%
-# #!pip install git+https://github.com/facebookincubator/MCGrad.git
+# Setup for Colab
+import sys
+if 'google.colab' in sys.modules:
+    # Install MCGrad
+    # !pip install -q "MCGrad[tutorials] @ git+https://github.com/facebookincubator/MCGrad.git"
+    # Download helper module
+    # !wget -q https://raw.githubusercontent.com/facebookincubator/MCGrad/tutorial_notebooks/tutorials/helpers.py
 
 # %%
 import numpy as np
