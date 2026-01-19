@@ -37,6 +37,9 @@
 # * To keep this tutorial compact, helper functions are located in `helpers.py` in this directory.
 
 # %%
+# #!pip install git+https://github.com/facebookincubator/MCGrad.git
+
+# %%
 import numpy as np
 import pandas as pd
 from sklearn import metrics as skmetrics
