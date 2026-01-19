@@ -9,6 +9,8 @@ The `.ipynb` notebook files are **auto-generated** from the `.py` source files.
 - ✅ **Edit:** `01_mcgrad_core.py` (source of truth)
 - ❌ **Don't edit:** `01_mcgrad_core.ipynb` (auto-generated)
 
+If you temporarily work in an `.ipynb`, convert it back to `.py` with `jupytext --to py` before committing; the pre-commit hook regenerates `.ipynb` from the `.py` and will overwrite manual notebook edits.
+
 The sync happens automatically via pre-commit hooks. If you're contributing:
 
 ```bash
